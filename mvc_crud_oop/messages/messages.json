@@ -1,0 +1,15 @@
+{
+  "common": {
+    "required": "This field is required.",
+    "numeric": "Please enter a valid number.",
+    "phone": "Phone must start with 09 and contain 11 digits.",
+    "date": "Invalid date format.",
+    "unique": "This value already exists.",
+    "pattern": "The format is invalid."
+  },
+  "student": {
+    "required": "Student field is required.",
+    "unique": "Student ID already exists.",
+    "pattern": "Student ID must be like ABC-2025-001."
+  }
+}
